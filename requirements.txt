@@ -80,7 +80,7 @@ pytrec_eval==0.5
 pytz==2025.2
 PyYAML==6.0.2
 rank-bm25==0.2.2
-requests==2.32.3
+requests==2.33.0
 requests-oauthlib==2.0.0
 requests-toolbelt==1.0.0
 rich==14.0.0
